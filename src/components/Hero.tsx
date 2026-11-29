@@ -1,7 +1,7 @@
 import Image from "next/image";
 export default function Hero() {
     return (
-        <section className="flex flex-col items-center text-center px-10 gap-10 relative min-h-screen w-full  bg-[#F7F4EF] pt-20">
+        <section className="flex flex-col items-center text-center px-10 gap-10 relative min-h-screen w-full bg-[#F7F4EF] pt-[15vh] overflow-hidden">
             <div className="relative z-10">
                 <p className="mb-5 text-sm tracking-[0.35em]">
                     THE DEBUT COLLECTION
@@ -18,8 +18,8 @@ export default function Hero() {
                 </button>
             </div>
 
-            <Image src="/images/hero/just-dress.png" alt="Adéra" width={2000} height={2000} className="absolute right-[-95px] bottom-[125px] h-[80vh] w-auto object-contain"/>
-            <Image src="/images/hero/single-back.png" alt="Adéra" width={2000} height={2000} className="absolute left-[-95px] bottom-[80px] h-[80vh] w-auto object-contain"/>
+            <Image src="/images/hero/just-dress.png" alt="Adéra" width={2000} height={2000} className="absolute right-[-95px] bottom-[10vh] h-[80vh] w-auto object-contain" />
+            <Image src="/images/hero/single-back.png" alt="Adéra" width={2000} height={2000} className="absolute left-[-95px] bottom-[6vh] h-[80vh] w-auto object-contain" />
             <svg
                 className="absolute left-[-1px] top-[-120px] w-[500px] h-[300px] pointer-events-none"
                 viewBox="0 0 650 380"
@@ -74,7 +74,7 @@ export default function Hero() {
                     strokeLinecap="round"
                     fill="none"
                 />
-             </svg>
+            </svg>
             <svg
                 className="absolute right-[-20px] top-[360px] w-[200px] h-[140px] pointer-events-none"
                 viewBox="0 0 180 120"
@@ -93,8 +93,8 @@ export default function Hero() {
                     fill="none"
                 />
             </svg>
-            
+
         </section>
-        
+
     );
 }   
